@@ -53,7 +53,7 @@ def meter(p, x, y, val, a=1.0, lab='STRENGTH'):
         h = 370 * clamp(val)
         col = mix(RED, GREEN, clamp(val))
         if h > 4: p.rect(-34, -6 - h, 34, -6, fill=col, r=16)
-        p.text(0, 36, lab, 22, CREAM, weight='Bold')
+        p.text(0, -404, lab, 22, CREAM, weight='Bold')
 
 def book(p, x, y, s=1.0, a=1.0, open_=1.0):
     with p.at(x, y, s, a):
@@ -74,15 +74,17 @@ def shelf_pad(p, x, y, col, s=1.0):
 # ---------------------------------------------------------------- beats
 def st_hook(p, tl, R, i):
     platform(p)
-    note(p, 90, -260, 1.7, YEL, txt='call mum\nbuy milk', curl=True, tsize=36)
-    glue_tube(p, -250, 0, 1.1)
+    note(p, 110, -250, 1.6, YEL, txt='call mum\nbuy milk', curl=True, tsize=36)
+    glue_tube(p, -250, 0, 1.15)
     cf = R.cue(i, 'failed')
-    if CUR['prepass']: sfx(cf, 'stamp')
-    else:
-        k = pop(tl, cf, 0.3)
-        if k > 0:
-            with p.at(-250, -150, k):
-                p.line([(-80, -80), (80, 80)], RED, w=18); p.line([(80, -80), (-80, 80)], RED, w=18)
+    if CUR['prepass']:
+        sfx(cf, 'stamp'); return
+    punch = 1.0 + (0.15 * math.exp(-(tl - cf) * 6) if tl >= cf else 0.0)
+    with p.at(-250, -150, punch):
+        p.line([(-80, -80), (80, 80)], RED, w=18); p.line([(80, -80), (-80, 80)], RED, w=18)
+    with p.at(0, -640, punch):
+        p.text(3, 7, 'THE GLUE', 64, (0, 0, 0, 90)); p.text(0, 0, 'THE GLUE', 64, CREAM)
+        p.text(4, 92, 'FAILED', 104, (0, 0, 0, 90)); p.text(0, 85, 'FAILED', 104, ROSE)
 
 def st_lab(p, tl, R, i):
     platform(p)
@@ -91,7 +93,7 @@ def st_lab(p, tl, R, i):
     cs = R.cue(i, 'super'); co = R.cue(i, 'opposite')
     v = 0.15 + 0.8 * ease((tl - cs + 0.2) / 0.8) - 0.85 * ease((tl - co + 0.2) / 0.8)
     meter(p, 260, -10, v, a=fin(tl, cs - 0.4, 0.3))
-    label(p, tl, R.cue(i, '1968'), -230, -360, '1968: Spencer Silver', -230, -270)
+    label(p, tl, R.cue(i, '1968'), -110, -380, '1968: Spencer Silver', -230, -270)
     label(p, tl, co + 0.3, 260, -520, 'Barely held', 260, -400, col=ROSE, tcol=WHITE)
     label(p, tl, R.cue(i, 'clean'), 20, -640, 'Peels off clean', 20, -200, col=CREAM)
 
@@ -105,44 +107,51 @@ def st_wait(p, tl, R, i):
         p.rect(-70, -190, 70, -150, fill=CREAM, r=6)
         p.text(0, -170, 'SOLUTION', 26, DARK)
     p.text(-160, -330 + 8 * math.sin(tl * 2), '?', 90, CREAM, a=fin(tl, 0.6, 0.4))
-    cy = R.cue(i, 'six')
-    yr = 1968 + int(6 * clamp((tl - cy + 0.1) / 1.6))
+    cy = R.cue(i, 'years')
+    flips = int(5 * clamp((tl - cy + 0.1) / 1.6))
     with p.at(190, -10, pop(tl, cy - 0.3, 0.4)):
         shadow(p, 0, 2, 100, 14)
         p.rect(-90, -240, 90, 0, fill=CREAM, r=12)
         p.rect(-90, -240, 90, -184, fill=FALU, r=12)
         p.rect(-90, -198, 90, -184, fill=FALU)
-        p.text(0, -212, 'YEAR', 26, WHITE)
-        p.text(0, -100, str(yr), 56, DARK)
-    label(p, tl, R.cue(i, 'solution'), 0, -560, '"A solution waiting for a problem"', None, None, size=30, col=CREAM)
+        p.text(0, -212, '1968', 26, WHITE)
+        for q in range(min(flips, 4)):
+            p.rect(-80 + q * 6, -176 + q * 6, 80 - q * 6, -150 + q * 6, fill=(225, 210, 190), r=4)
+        p.text(0, -80, 'YEARS PASS', 22, DARK, a=fin(tl, cy, 0.4))
+    label(p, tl, R.cue(i, 'solution'), 0, -560, '"a solution waiting for a problem to solve"', None, None, size=28, col=CREAM)
 
 def st_choir(p, tl, R, i):
     platform(p)
-    person(p, -120, 0, 1.5, col=(150, 40, 60), hair=(120, 90, 60))
-    with p.at(-30, -170):
-        p.rect(-60, -50, 60, 40, fill=(120, 40, 50), r=6)
-        p.rect(-54, -44, 54, 34, fill=(250, 244, 230), r=4)
-    for k, nx in enumerate((-260, -200)):
+    person(p, -150, 0, 1.5, col=(150, 40, 60), hair=(120, 90, 60))
+    with p.at(-40, -175, 0.55):
+        book(p, 0, 0, 1.0)
+    for k, nx in enumerate((-300, -240)):
         ny = -330 - 20 * math.sin(tl * 3 + k)
         p.ell(nx, ny, 14, 10, fill=GOLD, a=0.85); p.line([(nx + 12, ny), (nx + 12, ny - 50)], GOLD, w=5, a=0.85)
-    label(p, tl, R.cue(i, 'Art'), -120, -440, 'Art Fry', -120, -340)
-    cf = R.cue(i, 'falling')
+    label(p, tl, R.cue(i, 'Art'), -150, -460, 'Art Fry', -150, -340)
+    cf = R.cue(i, 'slipping')
+    last = None
     for k in range(3):
-        t0 = cf - 0.2 + k * 0.35
-        if tl > t0:
+        t0 = cf - 0.3 + k * 0.35
+        bx = -70 + k * 30
+        if tl <= t0:
+            p.rect(bx - 6, -230, bx + 6, -186, fill=WHITE, r=2)
+        else:
             u = tl - t0
-            fy = -170 + min(170, 200 * u * u)
-            fx = 20 + k * 60 + 30 * u
-            with p.at(fx, fy, 1.0, 1 - fin(tl, t0 + 1.4, 0.4)):
-                p.rect(-10, -45, 10, 45, fill=(250, 250, 255), r=3)
+            fy = -208 + min(200, 260 * u * u)
+            fx = bx + 50 * u
+            p.rect(fx - 6, fy - 22, fx + 6, fy + 22, fill=WHITE, r=2)
+            if k == 0: last = (fx, fy)
         if CUR['prepass']: sfx(t0)
-    label(p, tl, cf + 0.6, 200, -380, 'Bookmarks fall out', 140, -150, col=ROSE, tcol=WHITE)
+    if last:
+        label(p, tl, cf + 0.5, 190, -400, 'Bookmarks slip out', last[0], last[1] - 24, col=ROSE, tcol=WHITE)
 
 def st_fix(p, tl, R, i):
     platform(p)
     book(p, -60, -20, 1.4)
     cc = R.cue(i, 'coated')
     for k, (bx, col) in enumerate(((-150, YEL), (-80, PINKN), (60, BLUEN))):
+        if k == 2 and tl > R.cue(i, 'peeled'): continue
         a = fin(tl, cc + k * 0.25, 0.3)
         if a > 0:
             with p.at(bx, -205, 1.0, a):
@@ -150,11 +159,11 @@ def st_fix(p, tl, R, i):
         if CUR['prepass']: sfx(cc + k * 0.25)
     cp = R.cue(i, 'peeled')
     if tl > cp:
-        u = clamp((tl - cp) / 0.8)
-        with p.at(250, -300 - 80 * ease(u), 1.0, 1.0):
-            note(p, 0, 0, 0.6, YEL, curl=True)
+        u = ease(clamp((tl - cp) / 0.8))
+        with p.at(60, -205 - 90 * u, 1.0):
+            p.rect(-18, -70, 18, 30, fill=BLUEN, r=3)
     label(p, tl, R.cue(i, 'stayed'), -60, -460, 'It stays put', -100, -280)
-    label(p, tl, cp + 0.3, 230, -560, 'and peels off clean', 250, -420, col=CREAM)
+    label(p, tl, cp + 0.3, 170, -560, 'and peels off clean', 60, -420, col=CREAM)
 
 def st_launch(p, tl, R, i):
     platform(p, rx=420)
@@ -165,14 +174,14 @@ def st_launch(p, tl, R, i):
         seg = [pts[0]] + [pts[j] for j in range(1, len(pts)) if j <= up]
         if len(seg) > 1: p.line(seg, ROSE, w=8)
         p.text(0, -270, 'TEST LAUNCH', 22, CREAM, weight='Bold')
-    cf = R.cue(i, 'flopped')
+    cf = R.cue(i, 'sold')
     if CUR['prepass']: sfx(cf, 'stamp')
     else:
         k2 = pop(tl, cf, 0.3)
         if k2 > 0:
             with p.at(-210, -330, k2):
-                p.rect(-90, -36, 90, 36, fill=(255, 246, 236, 240), ol=RED, w=6, r=10)
-                p.text(0, 2, 'FLOP', 40, RED)
+                p.rect(-150, -36, 150, 36, fill=(255, 246, 236, 240), ol=RED, w=6, r=10)
+                p.text(0, 2, 'BARELY SOLD', 36, RED)
     cb = R.cue(i, 'Boise')
     with p.at(170, 0, pop(tl, R.cue(i, 'samples') - 0.2, 0.4)):
         for k in range(3):
@@ -224,7 +233,7 @@ SPEC = {
     'bg': {'top': (34, 30, 70), 'mid': (58, 40, 86), 'bot': (112, 70, 64), 'glow_col': (255, 210, 120)},
     'beats': [('@0', st_hook), ('In', st_lab), ('called', st_wait), ('Then', st_choir), ('So', st_fix),
               ('first', st_launch), ('1980', st_sale), ("what's", st_q), ('@sign', st_sign)],
-    'credits': {1: 'Sources: Minnesota Historical Society; NPR', 5: 'Source: Post-it brand history (3M)'},
+    'credits': {1: 'Sources: AP; NPR; MNHS', 5: 'Source: Post-it brand history (3M)'},
 }
 
 if __name__ == '__main__':
