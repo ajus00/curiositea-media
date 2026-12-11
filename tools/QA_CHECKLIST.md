@@ -19,6 +19,7 @@ Any BLOCKER = FAIL. MAJOR issues must be fixed unless the reviewer explains why 
 - Voice clearly on top: during speech, music + fx at least 12 dB below voice (measure RMS of stems or of the mix with/without voice). MAJOR if less.
 - Loudness of final mix: -16 to -12 LUFS integrated, true peak ≤ -1 dBTP. MAJOR otherwise.
 - Transcript of the final audio matches the script (no dropped or added words). BLOCKER if a sentence is missing.
+- words.json must belong to the exact raw.wav used: at every sentence start, the word onset in words.json matches an energy onset in raw.wav within 0.15 s. BLOCKER if not (a wrong take once slipped through with TTS reading "3M" as "three million"). Also listen-proxy acronyms/numbers: check their spoken duration is plausible.
 
 ## 3. Look: light, colour, legibility
 - Inspect at least one frame every 2 s plus every beat change. View them, don't just compute.
