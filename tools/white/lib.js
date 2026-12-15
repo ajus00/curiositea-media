@@ -7,7 +7,7 @@ const P = { paper: '#FAF8F3', paper2: '#F1ECE2', ink: '#16171B', grey: '#8A8F98'
   const css = `
   #capbox.stroke .w { -webkit-text-stroke: var(--capstroke) ${P.paper}; paint-order: stroke fill; text-shadow: 0 4px 0 rgba(22,23,27,.10); }
   #capbox .w.kwbox { -webkit-text-stroke: 0 transparent !important; text-shadow: none !important; border-radius: .18em; box-shadow: 0 5px 0 rgba(22,23,27,.9); }
-  #anchor .title { -webkit-text-stroke: 10px ${P.ink}; text-shadow: 0 8px 0 rgba(22,23,27,.85); }
+  #anchor .title { word-spacing: .14em; -webkit-text-stroke: 10px ${P.ink}; text-shadow: 0 8px 0 rgba(22,23,27,.85); }
   #banner { box-shadow: 0 7px 0 ${P.ink}; border-width: 5px; border-color: ${P.ink}; }
   .c-card { box-shadow: 0 10px 0 ${P.ink}; border: 5px solid ${P.ink}; }
   .c-label { box-shadow: 0 6px 0 rgba(22,23,27,.25); }
@@ -27,7 +27,7 @@ const P = { paper: '#FAF8F3', paper2: '#F1ECE2', ink: '#16171B', grey: '#8A8F98'
   .tag { display:inline-block; padding:10px 22px; border-radius:16px; border:4px solid ${P.ink}; background:#fff; box-shadow:0 6px 0 ${P.ink};
          font-family:'Inter Display'; font-weight:900; font-size:38px; color:${P.ink}; white-space:nowrap; }
   .c-stamp { background: rgba(250,248,243,.9) !important; }
-  .credit { font-family:'Inter'; font-weight:700; font-size:26px; color:#6C7078; white-space:nowrap; letter-spacing:.01em; }
+  .credit { font-family:'Inter'; font-weight:700; font-size:26px; color:#5A5E66; white-space:nowrap; letter-spacing:.01em; background:#FAF8F3; padding:3px 12px; border-radius:8px; }
   `;
   const s = document.createElement('style'); s.textContent = css; document.head.appendChild(s);
 })();
@@ -123,7 +123,7 @@ function comment(user, text, k, opts) {
 function tagItem(text, opts, bg, fg) {
   return Object.assign({ html: `<div class="tag" style="${bg ? 'background:' + bg + ';' : ''}${fg ? 'color:' + fg : ''}">${text}</div>`, in: 'pop' }, opts || {});
 }
-function credit(text, opts) { return Object.assign({ html: `<div class="credit">${text}</div>`, x: 540, y: 1300, in: 'fade', sfx: false }, opts || {}); }
+function credit(text, opts) { return Object.assign({ html: `<div class="credit">${text}</div>`, x: 540, y: 1292, in: 'fade', sfx: false }, opts || {}); }
 function pillBtn(text, col, opts) { return Object.assign({ html: `<div class="pillbtn" style="background:${col}">${text}</div>`, in: 'pop' }, opts || {}); }
 
 /* sign-off beat (put last) */
@@ -131,7 +131,7 @@ function signoffBeat(start) {
   return { id: 'signoff', start: start || "@And that's", transition: 'fade', bg: BG, banner: null, drift: 0.02,
     items: [
       { svg: teacupSVG(1.6), x: 540, y: 860, loop: { bob: 8, period: 2.4 } },
-      { type: 'text', text: '@curiositea.tea', size: 58, weight: 900, textColor: P.ink, x: 540, y: 1150, at: 0.2 },
-      { type: 'text', text: 'One story a day', size: 40, weight: 700, textColor: P.grey, x: 540, y: 1225, at: 0.35 },
+      { type: 'text', text: '@curiositea.tea', size: 58, weight: 900, textColor: P.ink, x: 540, y: 1150, at: 0.2, loop: { pulse: 0.04, period: 0.8 } },
+      { type: 'text', text: 'One story a day', size: 40, weight: 700, textColor: '#5A5E66', x: 540, y: 1225, at: 0.35 },
     ] };
 }
