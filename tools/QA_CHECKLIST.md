@@ -35,7 +35,7 @@ Any BLOCKER = FAIL. MAJOR issues must be fixed unless the reviewer explains why 
 - Length ≤ 60 s. Ends on a question or a clear payoff + sign-off.
 
 ## 5. Post copy
-- Caption: keyword-rich first line, short story, question CTA, a "send this to…" line, AI-voice disclosure, sources-in-comments line, max 5 hashtags. MAJOR if any missing; BLOCKER if more than 5 hashtags.
+- Caption: keyword-rich first line, short story, question CTA, a "send this to…" line, sources-in-comments line (no AI-voice line in the caption since 17 Dec 2026; the post carries Instagram's AI label instead), max 5 hashtags. MAJOR if any missing; BLOCKER if more than 5 hashtags.
 - Sources comment lists the sources actually used.
 
 ## Output format
