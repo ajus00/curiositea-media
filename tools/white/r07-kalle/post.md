@@ -21,7 +21,7 @@ see narration.txt. Sign-off: "And that's the tea."
 
 ## On-screen text that states facts
 "Sweden stops", "Christmas Eve", "15:00", "Stop", "EVERY 24 DECEMBER", "Millions watching", "The same cartoon special", "FROM 1958", "In Sweden it is called…", "Kalle Anka", "= Donald Duck", "Full title: “Kalle Anka och hans vänner önskar God Jul”", "SINCE 1960", "First aired in Sweden", calendar 1960 → 1980 → 2000 → 2026, "1 TV channel", "Back then", "Every Christmas Eve", "Every year", "THE DAY IS BUILT AROUND IT", "Lunch: before", "Presents: after", "Santa: after", "A common order of the day; every family has its own", "112", "Emergency calls", "Drop", "One year", "−26%", "112 calls, 3–4 pm on Christmas Eve 2013. Source: SOS Alarm via SVT", "2020", "4.5 MILLION", "Viewers", "A country of about 10 million" (people row: 4.5 of 10 coloured), "Record year: over 4.5 million viewers. Source: SVT, The Local", "DEC 24", "15:05", "24 December 2026, SVT1".
-No Disney character is drawn: the TV shows a plain star. "Donald Duck" appears only as text.
+No Disney character is drawn: in the opening the TV shows an original yellow duck silhouette (not Donald Duck), elsewhere a plain star. A Swedish flag is on screen from frame 0. "Donald Duck" appears only as text.
 
 ## Instagram caption
 Kalle Anka: why Sweden stops at 3 pm on Christmas Eve 📺🎄
@@ -32,12 +32,12 @@ What does your family watch every Christmas? 👇
 
 Send this to someone who has never heard of this tradition.
 
-Sources in the comments. Original 2D animation; narration is an AI voice.
+Sources in the comments.
 
 #sweden #christmas #kalleanka #didyouknow #traditions
 
 ## Sources comment
-Sources: SVT (the broadcaster: aired since 1960; 2026 start time 15:05) · The Local Sweden, citing MMS ratings (about 4.5 million viewers in 2020, the most since measurements began in 1993) · SVT Nyheter Dalarna, citing SOS Alarm (26% fewer emergency calls between 3 and 4 pm in 2013; the effect has shrunk since) · SCB (population) · Wikipedia, "From All of Us to All of You" · Slate, "Nordic Quack". Narration is AI-generated.
+Sources: SVT (the broadcaster: aired since 1960; 2026 start time 15:05) · The Local Sweden, citing MMS ratings (about 4.5 million viewers in 2020, the most since measurements began in 1993) · SVT Nyheter Dalarna, citing SOS Alarm (26% fewer emergency calls between 3 and 4 pm in 2013; the effect has shrunk since) · SCB (population) · Wikipedia, "From All of Us to All of You" · Slate, "Nordic Quack".
 
 ## YouTube Shorts
 Title: Why Sweden Stops at 3 PM on Christmas Eve (Kalle Anka)

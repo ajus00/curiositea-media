@@ -33,6 +33,24 @@ const PEOPLE = (() => {
   }
   return `<svg viewBox="0 0 844 160" width="844" height="160">${g}</svg>`;
 })();
+const FLAG = `<svg viewBox="0 0 340 300" width="340" height="300" overflow="visible"><rect x="6" y="0" width="14" height="300" rx="6" fill="${P.ink}"/><g><rect x="20" y="10" width="310" height="194" fill="#006AA7" stroke="${P.ink}" stroke-width="8" stroke-linejoin="round"/><rect x="104" y="10" width="44" height="194" fill="#FECC02"/><rect x="20" y="85" width="310" height="44" fill="#FECC02"/><rect x="20" y="10" width="310" height="194" fill="none" stroke="${P.ink}" stroke-width="8" stroke-linejoin="round"/></g></svg>`;
+function tvDuckSVG(s) {
+  s = s || 1;
+  return `<svg viewBox="0 0 560 500" width="${560 * s}" height="${500 * s}" overflow="visible">
+  <path d="M230 60 L170 4 M330 60 L400 4" stroke="${P.ink}" stroke-width="8" stroke-linecap="round"/>
+  <rect x="20" y="56" width="520" height="370" rx="44" fill="${P.brown}" stroke="${P.ink}" stroke-width="9"/>
+  <rect x="56" y="92" width="350" height="298" rx="30" fill="#DFF1FA" stroke="${P.ink}" stroke-width="8"/>
+  <path d="M120 300 L86 268 L128 262 Z" fill="${P.gold}" stroke="${P.ink}" stroke-width="7" stroke-linejoin="round"/>
+  <ellipse cx="212" cy="296" rx="104" ry="64" fill="${P.gold}" stroke="${P.ink}" stroke-width="8"/>
+  <path d="M170 292 Q214 262 258 292 Q214 326 170 292 Z" fill="#E09A2B" stroke="${P.ink}" stroke-width="6" stroke-linejoin="round"/>
+  <circle cx="292" cy="206" r="52" fill="${P.gold}" stroke="${P.ink}" stroke-width="8"/>
+  <path d="M334 198 L392 212 L336 232 Z" fill="${P.orange}" stroke="${P.ink}" stroke-width="7" stroke-linejoin="round"/>
+  <circle cx="304" cy="192" r="8" fill="${P.ink}"/>
+  <path d="M70 372 Q110 356 150 372 Q190 388 230 372 Q270 356 310 372 Q350 388 392 372" fill="none" stroke="#7FB8DA" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="474" cy="150" r="26" fill="${P.cream}" stroke="${P.ink}" stroke-width="7"/><circle cx="474" cy="234" r="26" fill="${P.cream}" stroke="${P.ink}" stroke-width="7"/>
+  <path d="M440 310 H508 M440 336 H508 M440 362 H508" stroke="${P.ink}" stroke-width="6" stroke-linecap="round"/>
+  <path d="M120 426 L90 496 M440 426 L470 496" stroke="${P.ink}" stroke-width="10" stroke-linecap="round"/></svg>`;
+}
 const floor = (y) => ({ svg: `<svg viewBox="0 0 1080 26" width="1080" height="26"><rect width="1080" height="8" rx="4" fill="${P.ink}"/></svg>`, x: 540, y });
 const viewer = (x, hair, top, o) => Object.assign({ type: 'person', x, y: 1240, size: 0.56, hairStyle: hair, top, pose: 'stand', expression: 'smile' }, o || {});
 
@@ -48,10 +66,13 @@ REEL.define({
       shake: [{ at: '@stops', amp: 6, dur: 0.3 }],
       items: [
         floor(1240),
-        { svg: clockSVG(3, 0, 1.25), x: 540, y: 880, loop: { pulse: 0.02, period: 1.0 } },
-        tagItem('Christmas Eve', { x: 300, y: 500, rot: -3, in: 'none' }, ACC, '#fff'),
-        { type: 'text', text: '15:00', size: 110, weight: 900, textColor: P.ink, bg: '#fff', pad: 18, radius: 18, stroke: P.ink, x: 770, y: 560, rot: 3, in: { at: '@three', fx: 'pop' } },
-        { type: 'stamp', text: 'Stop', color: ACC, size: 130, x: 540, y: 1150, rot: -6, at: '@stops' },
+        { svg: FLAG, x: 230, y: 560, rot: -4, loop: { bob: 4, period: 1.2 } },
+        { svg: tvDuckSVG(0.92), anchor: 'bottom', x: 400, y: 1240, loop: { bob: 3, period: 0.9 } },
+        { type: 'sticker', text: '*Kalle Anka*', bg: '#fff', textColor: P.ink, em: ACC, size: 66, x: 420, y: 716, rot: -3, in: 'none' },
+        { svg: clockSVG(3, 0, 0.6), x: 850, y: 580, loop: { pulse: 0.03, period: 1.0 } },
+        tagItem('Christmas Eve', { x: 590, y: 480, rot: 2, in: 'none' }, ACC, '#fff'),
+        { type: 'text', text: '15:00', size: 76, weight: 900, textColor: '#fff', bg: P.ink, pad: 16, radius: 18, x: 860, y: 800, rot: 3, in: { at: '@three', fx: 'pop' } },
+        { type: 'stamp', text: 'Stop', color: ACC, size: 88, x: 830, y: 1000, rot: -6, at: '@stops' },
       ] },
 
     { id: 'watch', start: '@Millions', transition: 'whip-left', banner: 'EVERY 24 DECEMBER',
