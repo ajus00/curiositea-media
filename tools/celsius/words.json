@@ -1,0 +1,607 @@
+[
+{
+"text": "The",
+"start_ms": 0,
+"end_ms": 100
+},
+{
+"text": "Celsius",
+"start_ms": 100,
+"end_ms": 700
+},
+{
+"text": "scale",
+"start_ms": 700,
+"end_ms": 1000
+},
+{
+"text": "started",
+"start_ms": 1000,
+"end_ms": 1500
+},
+{
+"text": "out",
+"start_ms": 1500,
+"end_ms": 1800
+},
+{
+"text": "upside",
+"start_ms": 1800,
+"end_ms": 2200
+},
+{
+"text": "down.|",
+"start_ms": 2200,
+"end_ms": 2500
+},
+{
+"text": "Water",
+"start_ms": 3100,
+"end_ms": 3400
+},
+{
+"text": "boiled",
+"start_ms": 3400,
+"end_ms": 3800
+},
+{
+"text": "at",
+"start_ms": 3800,
+"end_ms": 4000
+},
+{
+"text": "zero,",
+"start_ms": 4000,
+"end_ms": 4600
+},
+{
+"text": "and",
+"start_ms": 4700,
+"end_ms": 4900
+},
+{
+"text": "froze",
+"start_ms": 4900,
+"end_ms": 5300
+},
+{
+"text": "at",
+"start_ms": 5300,
+"end_ms": 5400
+},
+{
+"text": "a",
+"start_ms": 5400,
+"end_ms": 5550
+},
+{
+"text": "hundred.|",
+"start_ms": 5550,
+"end_ms": 5900
+},
+{
+"text": "In",
+"start_ms": 7600,
+"end_ms": 7700
+},
+{
+"text": "1742,",
+"start_ms": 7700,
+"end_ms": 9000
+},
+{
+"text": "the",
+"start_ms": 9000,
+"end_ms": 9200
+},
+{
+"text": "Swedish",
+"start_ms": 9200,
+"end_ms": 9700
+},
+{
+"text": "astronomer",
+"start_ms": 9700,
+"end_ms": 10300
+},
+{
+"text": "Anders",
+"start_ms": 10300,
+"end_ms": 10700
+},
+{
+"text": "Celsius,",
+"start_ms": 10700,
+"end_ms": 11500
+},
+{
+"text": "from",
+"start_ms": 11700,
+"end_ms": 11900
+},
+{
+"text": "Uppsala,",
+"start_ms": 11900,
+"end_ms": 12600
+},
+{
+"text": "proposed",
+"start_ms": 12700,
+"end_ms": 13200
+},
+{
+"text": "his",
+"start_ms": 13200,
+"end_ms": 13300
+},
+{
+"text": "scale.|",
+"start_ms": 13300,
+"end_ms": 13800
+},
+{
+"text": "He",
+"start_ms": 14600,
+"end_ms": 14700
+},
+{
+"text": "picked",
+"start_ms": 14700,
+"end_ms": 15100
+},
+{
+"text": "two",
+"start_ms": 15100,
+"end_ms": 15300
+},
+{
+"text": "points",
+"start_ms": 15300,
+"end_ms": 15700
+},
+{
+"text": "anyone",
+"start_ms": 15700,
+"end_ms": 16100
+},
+{
+"text": "could",
+"start_ms": 16100,
+"end_ms": 16300
+},
+{
+"text": "test:",
+"start_ms": 16300,
+"end_ms": 16700
+},
+{
+"text": "freezing",
+"start_ms": 17200,
+"end_ms": 17600
+},
+{
+"text": "water",
+"start_ms": 17600,
+"end_ms": 18100
+},
+{
+"text": "and",
+"start_ms": 18400,
+"end_ms": 18600
+},
+{
+"text": "boiling",
+"start_ms": 18600,
+"end_ms": 18900
+},
+{
+"text": "water.|",
+"start_ms": 18900,
+"end_ms": 19300
+},
+{
+"text": "Then",
+"start_ms": 20100,
+"end_ms": 20200
+},
+{
+"text": "he",
+"start_ms": 20200,
+"end_ms": 20300
+},
+{
+"text": "split",
+"start_ms": 20300,
+"end_ms": 20600
+},
+{
+"text": "the",
+"start_ms": 20600,
+"end_ms": 20700
+},
+{
+"text": "gap",
+"start_ms": 20700,
+"end_ms": 21000
+},
+{
+"text": "into",
+"start_ms": 21000,
+"end_ms": 21300
+},
+{
+"text": "a",
+"start_ms": 21300,
+"end_ms": 21420
+},
+{
+"text": "hundred",
+"start_ms": 21420,
+"end_ms": 21700
+},
+{
+"text": "steps.",
+"start_ms": 21700,
+"end_ms": 22300
+},
+{
+"text": "But",
+"start_ms": 23200,
+"end_ms": 23400
+},
+{
+"text": "he",
+"start_ms": 23400,
+"end_ms": 23500
+},
+{
+"text": "put",
+"start_ms": 23500,
+"end_ms": 23800
+},
+{
+"text": "zero",
+"start_ms": 23800,
+"end_ms": 24200
+},
+{
+"text": "at",
+"start_ms": 24200,
+"end_ms": 24300
+},
+{
+"text": "the",
+"start_ms": 24300,
+"end_ms": 24400
+},
+{
+"text": "boil.|",
+"start_ms": 24400,
+"end_ms": 24700
+},
+{
+"text": "So",
+"start_ms": 25400,
+"end_ms": 25600
+},
+{
+"text": "the",
+"start_ms": 25600,
+"end_ms": 25700
+},
+{
+"text": "hotter",
+"start_ms": 25700,
+"end_ms": 26100
+},
+{
+"text": "it",
+"start_ms": 26100,
+"end_ms": 26200
+},
+{
+"text": "got,",
+"start_ms": 26200,
+"end_ms": 26700
+},
+{
+"text": "the",
+"start_ms": 26900,
+"end_ms": 27000
+},
+{
+"text": "lower",
+"start_ms": 27000,
+"end_ms": 27300
+},
+{
+"text": "the",
+"start_ms": 27300,
+"end_ms": 27400
+},
+{
+"text": "number.|",
+"start_ms": 27400,
+"end_ms": 27800
+},
+{
+"text": "A",
+"start_ms": 28600,
+"end_ms": 28700
+},
+{
+"text": "warm",
+"start_ms": 28700,
+"end_ms": 29100
+},
+{
+"text": "summer",
+"start_ms": 29100,
+"end_ms": 29400
+},
+{
+"text": "day",
+"start_ms": 29400,
+"end_ms": 29700
+},
+{
+"text": "would",
+"start_ms": 29700,
+"end_ms": 29900
+},
+{
+"text": "read",
+"start_ms": 29900,
+"end_ms": 30100
+},
+{
+"text": "about",
+"start_ms": 30100,
+"end_ms": 30500
+},
+{
+"text": "seventy-five",
+"start_ms": 30500,
+"end_ms": 31200
+},
+{
+"text": "degrees.|",
+"start_ms": 31200,
+"end_ms": 31800
+},
+{
+"text": "Around",
+"start_ms": 32900,
+"end_ms": 33200
+},
+{
+"text": "the",
+"start_ms": 33200,
+"end_ms": 33300
+},
+{
+"text": "time",
+"start_ms": 33300,
+"end_ms": 33500
+},
+{
+"text": "he",
+"start_ms": 33500,
+"end_ms": 33600
+},
+{
+"text": "died,",
+"start_ms": 33600,
+"end_ms": 34200
+},
+{
+"text": "scientists",
+"start_ms": 34500,
+"end_ms": 35200
+},
+{
+"text": "flipped",
+"start_ms": 35200,
+"end_ms": 35500
+},
+{
+"text": "it,",
+"start_ms": 35500,
+"end_ms": 35800
+},
+{
+"text": "and",
+"start_ms": 36200,
+"end_ms": 36400
+},
+{
+"text": "some",
+"start_ms": 36400,
+"end_ms": 36700
+},
+{
+"text": "credit",
+"start_ms": 36700,
+"end_ms": 37100
+},
+{
+"text": "the",
+"start_ms": 37100,
+"end_ms": 37200
+},
+{
+"text": "botanist",
+"start_ms": 37200,
+"end_ms": 37800
+},
+{
+"text": "Linnaeus.|",
+"start_ms": 37800,
+"end_ms": 38600
+},
+{
+"text": "It",
+"start_ms": 39500,
+"end_ms": 39600
+},
+{
+"text": "was",
+"start_ms": 39600,
+"end_ms": 39800
+},
+{
+"text": "long",
+"start_ms": 39800,
+"end_ms": 40200
+},
+{
+"text": "called",
+"start_ms": 40200,
+"end_ms": 40700
+},
+{
+"text": "centigrade.|",
+"start_ms": 40900,
+"end_ms": 41700
+},
+{
+"text": "In",
+"start_ms": 43000,
+"end_ms": 43100
+},
+{
+"text": "1948,",
+"start_ms": 43100,
+"end_ms": 44400
+},
+{
+"text": "it",
+"start_ms": 44500,
+"end_ms": 44600
+},
+{
+"text": "was",
+"start_ms": 44600,
+"end_ms": 44800
+},
+{
+"text": "officially",
+"start_ms": 44800,
+"end_ms": 45300
+},
+{
+"text": "named",
+"start_ms": 45300,
+"end_ms": 45600
+},
+{
+"text": "after",
+"start_ms": 45600,
+"end_ms": 45900
+},
+{
+"text": "him.|",
+"start_ms": 45900,
+"end_ms": 46200
+},
+{
+"text": "Today",
+"start_ms": 47000,
+"end_ms": 47400
+},
+{
+"text": "almost",
+"start_ms": 47400,
+"end_ms": 47800
+},
+{
+"text": "every",
+"start_ms": 47800,
+"end_ms": 48100
+},
+{
+"text": "country",
+"start_ms": 48100,
+"end_ms": 48500
+},
+{
+"text": "uses",
+"start_ms": 48500,
+"end_ms": 48800
+},
+{
+"text": "it.|",
+"start_ms": 48800,
+"end_ms": 49100
+},
+{
+"text": "Except",
+"start_ms": 49600,
+"end_ms": 50000
+},
+{
+"text": "the",
+"start_ms": 50000,
+"end_ms": 50000
+},
+{
+"text": "United",
+"start_ms": 50000,
+"end_ms": 50400
+},
+{
+"text": "States.|",
+"start_ms": 50400,
+"end_ms": 51000
+},
+{
+"text": "Would",
+"start_ms": 52000,
+"end_ms": 52100
+},
+{
+"text": "you",
+"start_ms": 52100,
+"end_ms": 52200
+},
+{
+"text": "have",
+"start_ms": 52200,
+"end_ms": 52400
+},
+{
+"text": "flipped",
+"start_ms": 52400,
+"end_ms": 52700
+},
+{
+"text": "it,",
+"start_ms": 52700,
+"end_ms": 53000
+},
+{
+"text": "or",
+"start_ms": 53200,
+"end_ms": 53400
+},
+{
+"text": "kept",
+"start_ms": 53400,
+"end_ms": 53700
+},
+{
+"text": "it",
+"start_ms": 53700,
+"end_ms": 53800
+},
+{
+"text": "upside",
+"start_ms": 53800,
+"end_ms": 54200
+},
+{
+"text": "down?",
+"start_ms": 54200,
+"end_ms": 54600
+}
+]
