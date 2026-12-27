@@ -1,0 +1,3 @@
+import sys,cv2,numpy as np
+# sheet.py out H img img ...
+o,H=sys.argv[1],int(sys.argv[2]); I=[cv2.imread(p) for p in sys.argv[3:]]; I=[cv2.resize(i,(int(i.shape[1]*H/i.shape[0]),H),interpolation=cv2.INTER_AREA if i.shape[0]>H else cv2.INTER_CUBIC) for i in I if i is not None]; cv2.imwrite(o,np.hstack(I),[1,92])

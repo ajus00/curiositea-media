@@ -1,0 +1,524 @@
+{
+ "audio": "/home/claude/work/r2/husq/build/vo.wav",
+ "words": [
+  {
+   "text": "The",
+   "s": 0.06,
+   "e": 0.12,
+   "kw": false
+  },
+  {
+   "text": "chainsaw",
+   "s": 0.13,
+   "e": 0.66,
+   "kw": false
+  },
+  {
+   "text": "company",
+   "s": 0.67,
+   "e": 1.08,
+   "kw": false
+  },
+  {
+   "text": "Husqvarna",
+   "s": 1.09,
+   "e": 1.98,
+   "kw": true
+  },
+  {
+   "text": "started",
+   "s": 1.99,
+   "e": 2.45,
+   "kw": false
+  },
+  {
+   "text": "out",
+   "s": 2.46,
+   "e": 2.62,
+   "kw": false
+  },
+  {
+   "text": "making",
+   "s": 2.63,
+   "e": 3.0,
+   "kw": false
+  },
+  {
+   "text": "guns.",
+   "s": 3.01,
+   "e": 3.48,
+   "kw": true
+  },
+  {
+   "text": "In",
+   "s": 3.98,
+   "e": 4.04,
+   "kw": false
+  },
+  {
+   "text": "1689,",
+   "s": 4.05,
+   "e": 4.98,
+   "kw": false
+  },
+  {
+   "text": "it",
+   "s": 4.99,
+   "e": 5.195,
+   "kw": false
+  },
+  {
+   "text": "was",
+   "s": 5.205,
+   "e": 5.315,
+   "kw": false
+  },
+  {
+   "text": "a",
+   "s": 5.325,
+   "e": 5.375,
+   "kw": false
+  },
+  {
+   "text": "rifle",
+   "s": 5.355,
+   "e": 5.755,
+   "kw": false
+  },
+  {
+   "text": "factory",
+   "s": 5.765,
+   "e": 6.235,
+   "kw": false
+  },
+  {
+   "text": "for",
+   "s": 6.245,
+   "e": 6.365,
+   "kw": false
+  },
+  {
+   "text": "the",
+   "s": 6.375,
+   "e": 6.435,
+   "kw": false
+  },
+  {
+   "text": "Swedish",
+   "s": 6.445,
+   "e": 6.805,
+   "kw": false
+  },
+  {
+   "text": "crown.",
+   "s": 6.815,
+   "e": 7.265,
+   "kw": true
+  },
+  {
+   "text": "Then",
+   "s": 7.765,
+   "e": 7.915,
+   "kw": false
+  },
+  {
+   "text": "the",
+   "s": 7.925,
+   "e": 7.985,
+   "kw": false
+  },
+  {
+   "text": "rifle",
+   "s": 7.995,
+   "e": 8.395,
+   "kw": false
+  },
+  {
+   "text": "orders",
+   "s": 8.405,
+   "e": 8.725,
+   "kw": false
+  },
+  {
+   "text": "dried",
+   "s": 8.735,
+   "e": 9.045,
+   "kw": false
+  },
+  {
+   "text": "up.",
+   "s": 9.055,
+   "e": 9.195,
+   "kw": false
+  },
+  {
+   "text": "The",
+   "s": 9.695,
+   "e": 9.745,
+   "kw": false
+  },
+  {
+   "text": "factory",
+   "s": 9.735,
+   "e": 10.125,
+   "kw": false
+  },
+  {
+   "text": "had",
+   "s": 10.135,
+   "e": 10.265,
+   "kw": false
+  },
+  {
+   "text": "to",
+   "s": 10.275,
+   "e": 10.345,
+   "kw": false
+  },
+  {
+   "text": "find",
+   "s": 10.355,
+   "e": 10.615,
+   "kw": false
+  },
+  {
+   "text": "something",
+   "s": 10.625,
+   "e": 10.995,
+   "kw": false
+  },
+  {
+   "text": "new.",
+   "s": 11.005,
+   "e": 11.315,
+   "kw": true
+  },
+  {
+   "text": "So",
+   "s": 11.815,
+   "e": 12.065,
+   "kw": false
+  },
+  {
+   "text": "in",
+   "s": 12.075,
+   "e": 12.255,
+   "kw": false
+  },
+  {
+   "text": "1872,",
+   "s": 12.265,
+   "e": 13.395,
+   "kw": false
+  },
+  {
+   "text": "it",
+   "s": 13.675,
+   "e": 13.765,
+   "kw": false
+  },
+  {
+   "text": "made",
+   "s": 13.775,
+   "e": 14.045,
+   "kw": false
+  },
+  {
+   "text": "sewing",
+   "s": 14.055,
+   "e": 14.445,
+   "kw": true
+  },
+  {
+   "text": "machines.",
+   "s": 14.455,
+   "e": 15.085,
+   "kw": true
+  },
+  {
+   "text": "Then",
+   "s": 15.585,
+   "e": 15.785,
+   "kw": false
+  },
+  {
+   "text": "stoves.",
+   "s": 15.795,
+   "e": 16.515,
+   "kw": false
+  },
+  {
+   "text": "Typewriters.",
+   "s": 16.905,
+   "e": 17.695,
+   "kw": true
+  },
+  {
+   "text": "Bicycles.",
+   "s": 18.075,
+   "e": 18.765,
+   "kw": true
+  },
+  {
+   "text": "Motorcycles.",
+   "s": 19.125,
+   "e": 20.005,
+   "kw": true
+  },
+  {
+   "text": "The",
+   "s": 20.505,
+   "e": 20.555,
+   "kw": false
+  },
+  {
+   "text": "first",
+   "s": 20.555,
+   "e": 20.915,
+   "kw": false
+  },
+  {
+   "text": "chainsaw",
+   "s": 20.925,
+   "e": 21.415,
+   "kw": true
+  },
+  {
+   "text": "only",
+   "s": 21.425,
+   "e": 21.775,
+   "kw": false
+  },
+  {
+   "text": "arrived",
+   "s": 21.785,
+   "e": 22.165,
+   "kw": false
+  },
+  {
+   "text": "in",
+   "s": 22.175,
+   "e": 22.255,
+   "kw": false
+  },
+  {
+   "text": "1959.",
+   "s": 22.265,
+   "e": 23.305,
+   "kw": false
+  },
+  {
+   "text": "After",
+   "s": 23.635,
+   "e": 23.865,
+   "kw": false
+  },
+  {
+   "text": "two",
+   "s": 23.875,
+   "e": 24.075,
+   "kw": false
+  },
+  {
+   "text": "hundred",
+   "s": 24.085,
+   "e": 24.295,
+   "kw": false
+  },
+  {
+   "text": "and",
+   "s": 24.305,
+   "e": 24.405,
+   "kw": false
+  },
+  {
+   "text": "seventy",
+   "s": 24.415,
+   "e": 24.915,
+   "kw": false
+  },
+  {
+   "text": "years.",
+   "s": 24.925,
+   "e": 25.325,
+   "kw": true
+  },
+  {
+   "text": "Today,",
+   "s": 25.825,
+   "e": 26.285,
+   "kw": false
+  },
+  {
+   "text": "it",
+   "s": 26.525,
+   "e": 26.635,
+   "kw": false
+  },
+  {
+   "text": "sells",
+   "s": 26.645,
+   "e": 26.985,
+   "kw": false
+  },
+  {
+   "text": "robot",
+   "s": 26.995,
+   "e": 27.435,
+   "kw": true
+  },
+  {
+   "text": "lawn",
+   "s": 27.445,
+   "e": 27.745,
+   "kw": false
+  },
+  {
+   "text": "mowers.",
+   "s": 27.755,
+   "e": 28.215,
+   "kw": false
+  },
+  {
+   "text": "And",
+   "s": 28.715,
+   "e": 28.795,
+   "kw": false
+  },
+  {
+   "text": "the",
+   "s": 28.805,
+   "e": 28.855,
+   "kw": false
+  },
+  {
+   "text": "logo?",
+   "s": 28.865,
+   "e": 29.345,
+   "kw": false
+  },
+  {
+   "text": "It's",
+   "s": 29.845,
+   "e": 30.025,
+   "kw": false
+  },
+  {
+   "text": "still",
+   "s": 30.035,
+   "e": 30.255,
+   "kw": false
+  },
+  {
+   "text": "a",
+   "s": 30.265,
+   "e": 30.315,
+   "kw": false
+  },
+  {
+   "text": "gun",
+   "s": 30.325,
+   "e": 30.575,
+   "kw": true
+  },
+  {
+   "text": "sight.",
+   "s": 30.585,
+   "e": 31.045,
+   "kw": true
+  },
+  {
+   "text": "So,",
+   "s": 31.545,
+   "e": 31.855,
+   "kw": false
+  },
+  {
+   "text": "which",
+   "s": 32.335,
+   "e": 32.585,
+   "kw": false
+  },
+  {
+   "text": "of",
+   "s": 32.595,
+   "e": 32.675,
+   "kw": false
+  },
+  {
+   "text": "those",
+   "s": 32.685,
+   "e": 33.055,
+   "kw": false
+  },
+  {
+   "text": "would",
+   "s": 33.065,
+   "e": 33.175,
+   "kw": false
+  },
+  {
+   "text": "you",
+   "s": 33.185,
+   "e": 33.275,
+   "kw": false
+  },
+  {
+   "text": "never",
+   "s": 33.285,
+   "e": 33.495,
+   "kw": false
+  },
+  {
+   "text": "have",
+   "s": 33.505,
+   "e": 33.605,
+   "kw": false
+  },
+  {
+   "text": "guessed?",
+   "s": 33.615,
+   "e": 34.085,
+   "kw": false
+  },
+  {
+   "text": "And",
+   "s": 34.506,
+   "e": 34.636,
+   "kw": false
+  },
+  {
+   "text": "that's",
+   "s": 34.646,
+   "e": 34.856,
+   "kw": false
+  },
+  {
+   "text": "the",
+   "s": 34.866,
+   "e": 34.946,
+   "kw": false
+  },
+  {
+   "text": "tea.",
+   "s": 34.956,
+   "e": 35.456,
+   "kw": false
+  }
+ ],
+ "stats": {
+  "method": "asr",
+  "words": 84,
+  "span_s": 35.4,
+  "wpm": 142,
+  "articulation_wpm": 182,
+  "sentences": 16,
+  "words_per_sentence": 5.2,
+  "longest_pause_s": 0.5,
+  "first_word_s": 0.06,
+  "audio_s": 35.58,
+  "tempo": 1.0,
+  "f0_median_hz": 105,
+  "pitch_sd_semitones": 4.23
+ }
+}
