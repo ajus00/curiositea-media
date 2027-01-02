@@ -1,0 +1,592 @@
+[
+{
+"text": "This",
+"start_ms": 0,
+"end_ms": 400
+},
+{
+"text": "Swedish",
+"start_ms": 400,
+"end_ms": 800
+},
+{
+"text": "cream",
+"start_ms": 800,
+"end_ms": 1200
+},
+{
+"text": "bun|",
+"start_ms": 1200,
+"end_ms": 1600
+},
+{
+"text": "gets",
+"start_ms": 1700,
+"end_ms": 2000
+},
+{
+"text": "blamed",
+"start_ms": 2000,
+"end_ms": 2500
+},
+{
+"text": "for",
+"start_ms": 2500,
+"end_ms": 2600
+},
+{
+"text": "killing",
+"start_ms": 2600,
+"end_ms": 2900
+},
+{
+"text": "a",
+"start_ms": 2900,
+"end_ms": 3000
+},
+{
+"text": "king.|",
+"start_ms": 3000,
+"end_ms": 3400
+},
+{
+"text": "It's",
+"start_ms": 4200,
+"end_ms": 4400
+},
+{
+"text": "called",
+"start_ms": 4400,
+"end_ms": 4800
+},
+{
+"text": "a",
+"start_ms": 4800,
+"end_ms": 4900
+},
+{
+"text": "semla.|",
+"start_ms": 4900,
+"end_ms": 5500
+},
+{
+"text": "Stockholm,",
+"start_ms": 6800,
+"end_ms": 7500
+},
+{
+"text": "1771.|",
+"start_ms": 7600,
+"end_ms": 8700
+},
+{
+"text": "It's",
+"start_ms": 9400,
+"end_ms": 9600
+},
+{
+"text": "Fat",
+"start_ms": 9600,
+"end_ms": 9800
+},
+{
+"text": "Tuesday,",
+"start_ms": 9800,
+"end_ms": 10400
+},
+{
+"text": "and",
+"start_ms": 10500,
+"end_ms": 10700
+},
+{
+"text": "King",
+"start_ms": 10700,
+"end_ms": 11000
+},
+{
+"text": "Adolf",
+"start_ms": 11000,
+"end_ms": 11400
+},
+{
+"text": "Frederick",
+"start_ms": 11400,
+"end_ms": 11900
+},
+{
+"text": "has",
+"start_ms": 11900,
+"end_ms": 12100
+},
+{
+"text": "a",
+"start_ms": 12100,
+"end_ms": 12200
+},
+{
+"text": "huge",
+"start_ms": 12200,
+"end_ms": 12600
+},
+{
+"text": "dinner.|",
+"start_ms": 12600,
+"end_ms": 13000
+},
+{
+"text": "A",
+"start_ms": 13600,
+"end_ms": 13700
+},
+{
+"text": "diary",
+"start_ms": 13700,
+"end_ms": 14100
+},
+{
+"text": "lists",
+"start_ms": 14100,
+"end_ms": 14400
+},
+{
+"text": "lobster,",
+"start_ms": 14400,
+"end_ms": 15000
+},
+{
+"text": "caviar,",
+"start_ms": 15200,
+"end_ms": 15800
+},
+{
+"text": "sauerkraut",
+"start_ms": 16000,
+"end_ms": 16600
+},
+{
+"text": "and",
+"start_ms": 16600,
+"end_ms": 16700
+},
+{
+"text": "champagne.|",
+"start_ms": 16700,
+"end_ms": 17400
+},
+{
+"text": "Then",
+"start_ms": 17600,
+"end_ms": 17900
+},
+{
+"text": "comes",
+"start_ms": 17900,
+"end_ms": 18200
+},
+{
+"text": "dessert.|",
+"start_ms": 18200,
+"end_ms": 18800
+},
+{
+"text": "A",
+"start_ms": 19500,
+"end_ms": 19600
+},
+{
+"text": "semla,",
+"start_ms": 19600,
+"end_ms": 20200
+},
+{
+"text": "soaked",
+"start_ms": 20500,
+"end_ms": 20900
+},
+{
+"text": "in",
+"start_ms": 20900,
+"end_ms": 21000
+},
+{
+"text": "a",
+"start_ms": 21000,
+"end_ms": 21100
+},
+{
+"text": "bowl|",
+"start_ms": 21100,
+"end_ms": 21400
+},
+{
+"text": "of",
+"start_ms": 21400,
+"end_ms": 21500
+},
+{
+"text": "hot",
+"start_ms": 21500,
+"end_ms": 21800
+},
+{
+"text": "milk.|",
+"start_ms": 21800,
+"end_ms": 22200
+},
+{
+"text": "About",
+"start_ms": 23300,
+"end_ms": 23700
+},
+{
+"text": "3",
+"start_ms": 23700,
+"end_ms": 23900
+},
+{
+"text": "hours",
+"start_ms": 23900,
+"end_ms": 24100
+},
+{
+"text": "later,",
+"start_ms": 24100,
+"end_ms": 24600
+},
+{
+"text": "the",
+"start_ms": 24700,
+"end_ms": 24800
+},
+{
+"text": "king",
+"start_ms": 24800,
+"end_ms": 25000
+},
+{
+"text": "is",
+"start_ms": 25000,
+"end_ms": 25200
+},
+{
+"text": "dead.|",
+"start_ms": 25200,
+"end_ms": 25600
+},
+{
+"text": "The",
+"start_ms": 26400,
+"end_ms": 26500
+},
+{
+"text": "legend",
+"start_ms": 26500,
+"end_ms": 27000
+},
+{
+"text": "says|",
+"start_ms": 27000,
+"end_ms": 27400
+},
+{
+"text": "he",
+"start_ms": 27500,
+"end_ms": 27700
+},
+{
+"text": "ate",
+"start_ms": 27700,
+"end_ms": 28000
+},
+{
+"text": "14",
+"start_ms": 28000,
+"end_ms": 28700
+},
+{
+"text": "of",
+"start_ms": 28700,
+"end_ms": 28800
+},
+{
+"text": "them.|",
+"start_ms": 28800,
+"end_ms": 29100
+},
+{
+"text": "But",
+"start_ms": 30100,
+"end_ms": 30200
+},
+{
+"text": "the",
+"start_ms": 30200,
+"end_ms": 30300
+},
+{
+"text": "royal",
+"start_ms": 30300,
+"end_ms": 30700
+},
+{
+"text": "archives?|",
+"start_ms": 30700,
+"end_ms": 31300
+},
+{
+"text": "No",
+"start_ms": 32200,
+"end_ms": 32500
+},
+{
+"text": "record",
+"start_ms": 32500,
+"end_ms": 32900
+},
+{
+"text": "of",
+"start_ms": 32900,
+"end_ms": 33000
+},
+{
+"text": "that.|",
+"start_ms": 33000,
+"end_ms": 33400
+},
+{
+"text": "The",
+"start_ms": 34200,
+"end_ms": 34300
+},
+{
+"text": "number|",
+"start_ms": 34300,
+"end_ms": 34800
+},
+{
+"text": "only",
+"start_ms": 34900,
+"end_ms": 35200
+},
+{
+"text": "showed",
+"start_ms": 35200,
+"end_ms": 35500
+},
+{
+"text": "up",
+"start_ms": 35500,
+"end_ms": 35800
+},
+{
+"text": "much",
+"start_ms": 35800,
+"end_ms": 36200
+},
+{
+"text": "later.|",
+"start_ms": 36200,
+"end_ms": 36700
+},
+{
+"text": "His",
+"start_ms": 37500,
+"end_ms": 37600
+},
+{
+"text": "doctors",
+"start_ms": 37600,
+"end_ms": 38200
+},
+{
+"text": "blamed",
+"start_ms": 38200,
+"end_ms": 38600
+},
+{
+"text": "a",
+"start_ms": 38600,
+"end_ms": 38600
+},
+{
+"text": "stroke.|",
+"start_ms": 38600,
+"end_ms": 39200
+},
+{
+"text": "He",
+"start_ms": 39800,
+"end_ms": 39800
+},
+{
+"text": "was",
+"start_ms": 39800,
+"end_ms": 40000
+},
+{
+"text": "60,",
+"start_ms": 40000,
+"end_ms": 40600
+},
+{
+"text": "and",
+"start_ms": 41000,
+"end_ms": 41100
+},
+{
+"text": "he'd",
+"start_ms": 41100,
+"end_ms": 41300
+},
+{
+"text": "been|",
+"start_ms": 41300,
+"end_ms": 41600
+},
+{
+"text": "unwell",
+"start_ms": 41600,
+"end_ms": 42100
+},
+{
+"text": "for",
+"start_ms": 42100,
+"end_ms": 42300
+},
+{
+"text": "years.|",
+"start_ms": 42300,
+"end_ms": 42900
+},
+{
+"text": "So",
+"start_ms": 44200,
+"end_ms": 44400
+},
+{
+"text": "did",
+"start_ms": 44400,
+"end_ms": 44600
+},
+{
+"text": "the",
+"start_ms": 44600,
+"end_ms": 44700
+},
+{
+"text": "bun",
+"start_ms": 44700,
+"end_ms": 45000
+},
+{
+"text": "kill",
+"start_ms": 45000,
+"end_ms": 45200
+},
+{
+"text": "him?|",
+"start_ms": 45200,
+"end_ms": 45400
+},
+{
+"text": "Maybe",
+"start_ms": 46300,
+"end_ms": 46700
+},
+{
+"text": "it",
+"start_ms": 46700,
+"end_ms": 46800
+},
+{
+"text": "just",
+"start_ms": 46800,
+"end_ms": 47100
+},
+{
+"text": "finished|",
+"start_ms": 47100,
+"end_ms": 47500
+},
+{
+"text": "a",
+"start_ms": 47500,
+"end_ms": 47600
+},
+{
+"text": "very",
+"start_ms": 47600,
+"end_ms": 47800
+},
+{
+"text": "long",
+"start_ms": 47800,
+"end_ms": 48100
+},
+{
+"text": "job.|",
+"start_ms": 48100,
+"end_ms": 48500
+},
+{
+"text": "In",
+"start_ms": 49800,
+"end_ms": 49900
+},
+{
+"text": "Sweden,",
+"start_ms": 49900,
+"end_ms": 50500
+},
+{
+"text": "semla",
+"start_ms": 51200,
+"end_ms": 51700
+},
+{
+"text": "season|",
+"start_ms": 51700,
+"end_ms": 52300
+},
+{
+"text": "has",
+"start_ms": 52300,
+"end_ms": 52500
+},
+{
+"text": "just",
+"start_ms": 52500,
+"end_ms": 52900
+},
+{
+"text": "begun.|",
+"start_ms": 52900,
+"end_ms": 53400
+},
+{
+"text": "How",
+"start_ms": 54400,
+"end_ms": 54600
+},
+{
+"text": "many",
+"start_ms": 54600,
+"end_ms": 54800
+},
+{
+"text": "could",
+"start_ms": 54800,
+"end_ms": 55000
+},
+{
+"text": "you",
+"start_ms": 55000,
+"end_ms": 55200
+},
+{
+"text": "eat?",
+"start_ms": 55200,
+"end_ms": 55500
+}
+]
